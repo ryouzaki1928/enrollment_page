@@ -1,0 +1,109 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  background: #fff8dc; 
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #800000, #4b0000); /* maroon gradient */
+  color: white;
+  padding: 1rem;
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+}
+.logo a {
+  color: white;
+  text-decoration: none;
+}
+.logo a:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 2rem 1rem;
+  flex: 1;
+}
+.hero h1 {
+  margin-bottom: 1rem;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+.hero input,
+.hero button {
+  margin: 0.6rem 0;
+}
+
+/* Form inputs */
+form input[type="text"],
+form input[type="email"],
+form input[type="number"],
+form input[type="password"] {
+  width: 85%;
+  max-width: 340px;
+  padding: 0.8rem;
+  margin: 0.7rem auto;
+  border: 1px solid #800000; 
+  border-radius: 8px;
+  font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+  display: block;
+  background: #fffdf5; 
+}
+form input:focus {
+  border-color: #ffcc00; 
+  box-shadow: 0 0 6px rgba(255, 204, 0, 0.5);
+  outline: none;
+}
+
+/* Buttons */
+.main-btn {
+  padding: 0.7rem 1.3rem;
+  margin-top: 1rem;
+  background: #800000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+.main-btn:hover {
+  background: #a52a2a;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+  background: linear-gradient(180deg, #800000, #4b0000);
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 25px 25px 0 0;
+  box-shadow: 0 -4px 8px rgba(0,0,0,0.3);
+  font-size: clamp(0.85rem, 1.5vw, 1rem);
+  margin-top: auto;
+}
+
+
+.message {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.captcha-section,
+.book-card,
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
